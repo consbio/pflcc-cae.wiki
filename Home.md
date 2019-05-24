@@ -89,3 +89,11 @@ Register the service to start on server reboot:
 * `sudo systemctl daemon-reload`
 * `sudo systemctl enable mbtileserver`
 
+## Uploading new tiles
+
+Tiles are stored in `/home/app/tiles`.  
+1. Upload new tiles to this directory (`cd` or `mv` may need to be done as `sudo`).
+2. restart the tileserver `sudo service mbtileserver restart`
+3. check the status to make sure it started correctly `sudo service mbtileserver status`
+
+
